@@ -1,0 +1,252 @@
+
+============================================================
+SECURITY LOG ANALYSIS SUMMARY
+============================================================
+
+[Overview]
+First Event : Apr 15, 2011, 9:59 AM EST
+Last Event  : Apr 16, 2011, 10:07 AM EST
+Total Events: 78320
+
+[Top Human User Logons]
+User                      Logon Count
+----------------------------------------
+grant.larson              85
+Matt.Edwards              85
+randal.graves             84
+shauna.leedy              83
+hannibal.smith            83
+don.allen                 83
+bill.lumburg              82
+Shawn.Pen                 82
+Janine.Brown              81
+trish.perkins             81
+
+[ALL HUMAN USER LOGONS]
+User                      Logon Count
+----------------------------------------
+grant.larson              85
+Matt.Edwards              85
+randal.graves             84
+shauna.leedy              83
+hannibal.smith            83
+don.allen                 83
+bill.lumburg              82
+Shawn.Pen                 82
+Janine.Brown              81
+trish.perkins             81
+Bobby.Brown               81
+fox.maulder               81
+greg.lawson               81
+christina.saint           80
+stu.price                 80
+david.spade               80
+amy.chicha                80
+jeff.wright               80
+chad.brown                80
+Nancy.Branson             80
+todd.smith                79
+harry.potter              79
+Bob.Hunnington            79
+del.griffith              79
+joseph.sharpe             79
+russ.gibson               79
+hollie.gilbert            78
+Miles.Harrison            78
+christa.pool              78
+trevor.pierce             78
+chet.donnelly             78
+Penny.Colbertson          78
+Micky.Watson              78
+ron.livingston            78
+ruby.rodd                 78
+jeff.spicoli              77
+Cindy.Edwards             77
+cameron.locke             77
+Gary.Zanderson            77
+Richard.Sturdy            77
+tammy.miller              77
+brad.hamilton             77
+Patrick.Yellowstone       76
+billy.chick               76
+Riley.Roberts             76
+todd.bradford             75
+ian.weidert               75
+brad.perry                75
+Kevin.Evets               75
+jeremy.dumas              74
+dick.dickerson            74
+charlie.sheen             74
+Sara.Richards             74
+Cheryl.Smith              74
+albert.cross              74
+chris.farley              74
+laura.mickey              73
+Larry.Edison              73
+tracy.smith               73
+lauren.adams              73
+mitch.hedburg             73
+dante.hicks               72
+adam.west                 72
+tara.jones                72
+Stanley.Cooper            72
+april.olsen               71
+Peter.Parker              71
+Sally.Milton              71
+Ron.Burgundy              71
+Trisha.McDonald           70
+ashton.cooper             69
+Sean.Parker               69
+alissa.yaeger             68
+angela.gilbert            68
+alex.grant                68
+Ashley.Bentson            67
+Tommy.Peterson            67
+john.stiles               65
+chris.lockwood            65
+craig.denny               65
+kim.garret                64
+brenda.strong             64
+jeff.tarino               64
+butch.coolidge            64
+Ryan.Mathews              62
+Greg.Webb                 62
+abby.sinclair             62
+patty.small               61
+Vince.Barnes              60
+steve.westin              60
+alan.garner               59
+gary.wallace              58
+jose.rodriguez            58
+bill.hader                58
+Administrator             58
+Jack.Sparrow              58
+Michael.Adams             57
+Madison.Wescott           56
+mike.biggs                56
+dana.scully               56
+chester.eater             56
+Emma.Richards             56
+Veronica.Corningston      56
+Lashika.King              56
+michelle.peterson         56
+rachel.morgan             56
+michael.bloomberg         56
+Jessica.Bowen             56
+justin.stevenson          56
+jackie.irby               56
+Olivia.Matson             55
+brian.tassel              55
+terry.hugh                54
+sophia.richards           53
+Vinny.Andrews             52
+Ian.Richards              52
+apu.mohammed              51
+korben.dallas             50
+Ashley.OBrien             50
+brandy.brown              50
+Willy.Littleton           50
+Cash.Jenson               50
+ashley.kennedy            49
+Sue.Anderson              49
+Brad.Ashton               49
+adrianna.white            48
+phil.wenneck              47
+eric.nunn                 46
+doug.billings             45
+Laura.Bambi               45
+john.campbell             44
+Melissa.Williamson        44
+Milton.Watoms             44
+b.a.baracus               43
+Aldo.Rain                 42
+marcellus.wallace         41
+kylee.michaels            40
+vincent.vega              40
+vera.smith                39
+Mike.Dudley               38
+pablo.francisco           38
+Conner.Thomas             37
+Adam.Richardson           36
+Ash.Underwood             35
+lone.starr                35
+ivy.tamwood               32
+rick.ross                 31
+kevin.smith               29
+robert.downey             28
+Cal.Trump                 26
+ANONYMOUS LOGON           20
+sam.johnson               17
+Rex.Mantooth              14
+Harry.Sanders             14
+jules.winnfield           14
+administrator             4
+
+[Authentication Anomalies (Z-Score >= 2)]
+
+[After-Hours Activity (00:00–05:00 EST)]
+Apr 16, 2011, 12:00 AM EST → 1517 logons
+Apr 16, 2011, 1:00 AM EST → 1301 logons
+Apr 16, 2011, 2:00 AM EST → 1615 logons
+Apr 16, 2011, 3:00 AM EST → 1376 logons
+Apr 16, 2011, 4:00 AM EST → 1500 logons
+Apr 16, 2011, 5:00 AM EST → 1265 logons
+
+[Indicators of Compromise]
+- Security log clearing detected
+- Failed authentication attempts observed
+
+============================================================
+HOURLY LOGON TABLE (ALL 4624 EVENTS)
+============================================================
+Time (EST)                     Logons     Z-Score
+------------------------------------------------------------
+Apr 15, 2011, 9:00 AM EST      16         -3.57
+Apr 15, 2011, 10:00 AM EST     1543       0.60
+Apr 15, 2011, 11:00 AM EST     1431       0.29
+Apr 15, 2011, 12:00 PM EST     1556       0.63
+Apr 15, 2011, 1:00 PM EST      1305       -0.05
+Apr 15, 2011, 2:00 PM EST      1459       0.37
+Apr 15, 2011, 3:00 PM EST      1321       -0.01
+Apr 15, 2011, 4:00 PM EST      1419       0.26
+Apr 15, 2011, 5:00 PM EST      1374       0.14
+Apr 15, 2011, 6:00 PM EST      1436       0.31
+Apr 15, 2011, 7:00 PM EST      1450       0.34
+Apr 15, 2011, 8:00 PM EST      1513       0.52
+Apr 15, 2011, 9:00 PM EST      1373       0.13
+Apr 15, 2011, 10:00 PM EST     1465       0.39
+Apr 15, 2011, 11:00 PM EST     1389       0.18
+Apr 16, 2011, 12:00 AM EST     1517       0.53
+Apr 16, 2011, 1:00 AM EST      1301       -0.06
+Apr 16, 2011, 2:00 AM EST      1615       0.79
+Apr 16, 2011, 3:00 AM EST      1376       0.14
+Apr 16, 2011, 4:00 AM EST      1500       0.48
+Apr 16, 2011, 5:00 AM EST      1265       -0.16
+Apr 16, 2011, 6:00 AM EST      1428       0.28
+Apr 16, 2011, 7:00 AM EST      1286       -0.10
+Apr 16, 2011, 8:00 AM EST      1399       0.21
+Apr 16, 2011, 9:00 AM EST      1458       0.37
+Apr 16, 2011, 10:00 AM EST     220        -3.01
+
+============================================================
+SECURITY INCIDENT NARRATIVE SUMMARY
+============================================================
+
+Monitoring Period: Apr 15, 2011, 9:59 AM EST → Apr 16, 2011, 10:07 AM EST
+
+Baseline:
+- Mean hourly logons: 1323.65
+- Standard deviation: 366.56
+
+Findings:
+- 0 anomaly windows detected (Z >= 2)
+- 6 after-hours windows detected
+- 1 accounts involved in failed logons
+
+Risk Indicators:
+
+- CRITICAL: Security log clearing detected
+- Potential credential attack patterns observed
+
+Conclusion:
+Authentication activity shows intermittent anomalies and off-hours access patterns requiring validation against authorized administrative activity.
